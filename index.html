@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 
 <head>
   <meta charset="UTF-8">
@@ -30,13 +30,12 @@
             <option value="Celular - R$1400">Celular - R$1400</option>
             <option value="Oculus VR - R$5000">Oculus VR - R$5000</option>
           </select>
-          </div>
         </label>
 
         <section class="parte-inferior">
           <label class="campo-grupo">
             <span class="texto-medio-azul">Qtde.</span>
-            <input class="quantidade-input" id="quantidade" type="number" placeholder="100">
+            <input class="quantidade-input" id="quantidade" type="number" placeholder="1" min="1">
           </label>
 
           <section class="botoes-wrapper">
@@ -46,25 +45,23 @@
         </section>
       </form>
     </section>
+
     <section class="carrinho">
-      <img src="./assets/carrinho-cinza.svg" alt="Imagem de um carrinho de compras cinza">
-
       <div class="titulo-wrapper">
-        <img src="./assets/icone-carrinho.svg" alt="ícone de carrinho">
-
+        <svg class="carrinho-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M3 3H5L5.4 5M7 13H17L21 5H5.4M7 13L5.4 5M7 13L4.7 15.3C4.3 15.7 4.6 16.5 5.1 16.5H17M17 13V16.5M9 19.5C9.8 19.5 10.5 20.2 10.5 21S9.8 22.5 9 22.5 7.5 21.8 7.5 21 8.2 19.5 9 19.5ZM20 19.5C20.8 19.5 21.5 20.2 21.5 21S20.8 22.5 20 22.5 18.5 21.8 18.5 21 19.2 19.5 20 19.5Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
         <h2 class="carrinho__titulo">Produtos no carrinho</h2>
       </div>
 
       <section class="carrinho__produtos" id="lista-produtos">
-        <section class="carrinho__produtos__produto">
-          <span class="texto-azul">1x</span> Celular <span class="texto-azul">R$1400</span>
-        </section>
+        <div class="empty-cart">Nenhum produto adicionado</div>
       </section>
 
       <div class="divisoria"></div>
 
       <p class="carrinho__total">
-        Total: <span class="texto-azul" id="valor-total">R$1400</span>
+        Total: <span class="texto-azul" id="valor-total">R$ 0</span>
       </p>
     </section>
   </main>
